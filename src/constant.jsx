@@ -27,6 +27,7 @@ import image2 from './assets/Gallery_images/image2.png'
 import image3 from './assets/Gallery_images/image3.png'
 
 
+//About Data
 export const aboutData = [
   {
     id: 1,
@@ -38,24 +39,24 @@ export const aboutData = [
     id: 2,
     icon: <PiMedalLight />,
     title: "Quality Service",
-    desc: "Central Tirora location with easy accessibility",
+    desc: "Dedicated staff ensuring comfort and satisfaction",
   },
   {
     id: 3,
     icon: <MdPeople />,
     title: "Family Friendly",
-    desc: "Central Tirora location with easy accessibility",
+    desc: "Perfect for families and business travelers",
   },
   {
     id: 4,
     icon: <IoMdStarOutline />,
     title: "3-Star Comfort",
-    desc: "Central Tirora location with easy accessibility",
+    desc: "Affordable luxury with premium amenities",
   },
 ];
 
 
-
+// Room Data
 export const roomsData = [
   {
     id: 1,
