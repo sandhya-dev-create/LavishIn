@@ -18,8 +18,8 @@ const Hero = () => {
             3-Star Family-Friendly Hotel
           </p>
           <h1 className="text-white text-3xl md:text-4xl lg:text-5xl md:text-5xl font-medium mb-8 max-w-4xl mx-auto">
-            Comfortable Stay at Hotel Sahyog,
-            <span className="block mt-4">Tirora</span>
+           Experience Comfort and Style at Hotel Lavish Inn,
+            <span className="">Gondia</span>
           </h1>
           <p className="text-xl sm:text-2xl text-gray-200 mb-10 ">
             Affordable Luxury for Families and Business Travelers
@@ -27,13 +27,13 @@ const Hero = () => {
         </div>
         <div className="flex gap-6">
           {/* buttons */}
-         <a href="#booking">
-           <button className="text-[#1e3a5f] bg-yellow-500  hover:bg-[#c4a137] px-8 py-4 rounded-xl font-medium transition-all duration-300">
+         <a href="#contact">
+           <button className="text-[#1e3a5f] bg-yellow-500  hover:bg-[#c4a137] px-8 py-4 rounded-xl font-medium transition-all duration-300 cursor-pointer">
             Book Your Stay
           </button>
          </a>
           <a href="#rooms">
-            <button className="border-2 border-white text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm  px-8 py-4 rounded-xl font-medium transition-all duration-300">
+            <button className="border-2 border-white text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm  px-8 py-4 rounded-xl font-medium transition-all duration-300 cursor-pointer">
             View Rooms
           </button>
           </a>

@@ -29,7 +29,7 @@ const LocationSection = () => {
 
       </div>
       <div className='max-w-6xl mx-auto mt-8 overflow-hidden rounded-2xl shadow-lg'>
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4267.018814528721!2d79.92868483848505!3d21.40345875638621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2b052675635c23%3A0x7324b503af6aa526!2sCAPITAL%20O41969%20Sahyog%20Hotel!5e0!3m2!1sen!2sin!4v1773850277026!5m2!1sen!2sin" width="100%" height="450" style={{border:0}} allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3713.3524266266236!2d80.19195757526839!3d21.45468408030339!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2bafde69ae59e5%3A0xfe84870f430707fe!2sHotel%20Lavish%20Inn!5e0!3m2!1sen!2sin!4v1774608822682!5m2!1sen!2sin" width="100%" height="450" style={{border:0}} allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 
 
 

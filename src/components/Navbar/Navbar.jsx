@@ -39,8 +39,8 @@ const Navbar = () => {
         </div>
         {/* Hotel Name */}
         <div>
-          <p className="text-lg font-bold text-gray-700">Hotel Sahyog</p>
-          <span className="text-xs text-gray-500">Tirora, Maharashtra</span>
+          <p className="text-lg font-bold text-gray-700">Hotel Lavish Inn</p>
+          <span className="text-xs text-gray-500">Gondia, Maharashtra</span>
         </div>
       </div>
       {/* Menu items */}
@@ -55,7 +55,7 @@ const Navbar = () => {
         </ul>
 
 {/* Desktop Book Now */}
-      <a href="#booking" className="hidden md:block shrink-0 ">
+      <a href="#contact" className="hidden md:block shrink-0 ">
         <button className="bg-yellow-400 px-8 py-3 rounded-2xl">Book Now</button>
       </a>
 

@@ -7,10 +7,11 @@ import About from './components/About/About'
 import Amenities from './components/Amenities/Amenities'
 import LocationSection from './components/LocationSection/LocationSection'
 import Room from './components/Room/Room'
-import Dinning from './components/Dinning/Dinning'
+
 import Gallery from './components/Gallery/Gallery'
 import Booking from './components/Booking/Booking'
 import Footer from './components/Footer/Footer'
+import Restaurant from './components/Restaurant/Restaurant'
 
 
 function App() {
@@ -23,7 +24,7 @@ function App() {
 <About/>
 <Room/>
 <Amenities/>
-<Dinning/>
+<Restaurant/>
 <Gallery/>
 <LocationSection/>
 <Booking/>

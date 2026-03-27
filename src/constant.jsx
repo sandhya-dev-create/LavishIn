@@ -5,7 +5,7 @@ import { IoMdStarOutline } from "react-icons/io";
 
 // Amenities imports
 import { IoWifi } from "react-icons/io5";
-import { MdPool, MdAir } from "react-icons/md";
+import { MdOutlineStarOutline, MdAir } from "react-icons/md";
 import { FaRegClock } from "react-icons/fa6";
 import { FaCarSide } from "react-icons/fa";
 import { PiTShirtLight } from "react-icons/pi";
@@ -18,13 +18,17 @@ import { FiPhone } from "react-icons/fi";
 import { MdOutlineEmail } from "react-icons/md";
 
 // room imports
-import room from './assets/Room_images/room.jpg'
-import image from './assets/Room_images/image.png'
+import room1 from './assets/Room_images/room1.jpg'
+import family from './assets/Room_images/family.jpg'
+
 
 // gallry imports
-import image1 from './assets/Gallery_images/image1.png'
-import image2 from './assets/Gallery_images/image2.png'
-import image3 from './assets/Gallery_images/image3.png'
+import galleryImg1 from './assets/Gallery_images/galleryImg1.png'
+import galleryImg2 from './assets/Gallery_images/galleryImg2.png'
+import galleryImg3 from './assets/Gallery_images/galleryImg3.png'
+import galleryImg4 from './assets/Gallery_images/galleryImg4.png'
+import galleryImg5 from './assets/Gallery_images/galleryImg5.png'
+import galleryImg6 from './assets/Gallery_images/galleryImg6.png'
 
 
 //About Data
@@ -33,7 +37,7 @@ export const aboutData = [
     id: 1,
     icon: <MdLocationOn />,
     title: "Prime Location",
-    desc: "Central Tirora location with easy accessibility",
+    desc: "Located on APMC Road near the railway station with easy access to the city.",
   },
   {
     id: 2,
@@ -60,31 +64,30 @@ export const aboutData = [
 export const roomsData = [
   {
     id: 1,
-    image: room,
+    image: room1,
     title: "Executive Room",
-    capacity: "2 Adults",
-    desc: "Spacious room with modern amenities, perfect for business travelers and couples seeking comfort and style.",
-    features:  [
-      { label: "Multiple Beds", icon: <MdPeople /> },
-      { label: "Free Wi-Fi", icon: <IoWifi />},
-      { label: "AC", icon: <MdAir /> },
-      { label: "Smart TV", icon: <FiTv /> },
-    ]
+    capacity: "2 Guests",
+    desc: "Stylish and comfortable room with modern amenities perfect for business travelers.",
+    tags: ["King Bed", "Free Wi-Fi", "Work Desk"],
   },
   {
     id: 2,
-    image: image,
-    title: "Family Suite",
-    capacity: "4-5 People",
-    desc: "Generous suite designed for families with multiple beds and extra space for a comfortable group stay.",
-    features:  [
-      { label: "Multiple Beds", icon: <MdPeople /> },
-      { label: "Free Wi-Fi", icon: <IoWifi />},
-      { label: "AC", icon: <MdAir /> },
-      { label: "Smart TV", icon: <FiTv /> },
-    ]
+    image: galleryImg5,
+    title: "Deluxe Room",
+    capacity: "2 Guests",
+    desc: "Spacious room with premium furnishings and a luxurious ambiance for a relaxing stay.",
+    tags: ["Queen Bed", "Mini Bar", "City View"],
+  },
+  {
+    id: 3,
+    image: family,
+    title: "Family Room",
+    capacity: "4 Guests",
+    desc: "Large comfortable room designed for families with extra space and multiple beds.",
+    tags: ["Twin Beds", "Extra Space", "Family Friendly"],
   },
 ]
+
 
 
 
@@ -100,9 +103,9 @@ export const amenitiesData = [
   },
   {
     id: 2,
-    icon: <MdPool />,
-    title: "Indoor Swimming Pool",
-    desc: "Relax and refresh in our indoor pool",
+    icon: <MdOutlineStarOutline />,
+    title: "Exective Room",
+    desc: "Modern interiors with premium furnishings for a luxurious stay",
   },
   {
     id: 3,
@@ -143,11 +146,12 @@ export const amenitiesData = [
 ];
 
 export const galleryData = [
-  { id: 1, image: image1, alt: "Hotel exterior" },
-  { id: 2, image: image2, alt: "Room" },
-  { id: 3, image: image3, alt: "Rooms " },
-  
-  
+  { id: 1, image: galleryImg1, category: "Rooptop", title: "Roof Top" },
+  { id: 2, image: galleryImg2, category: "Rooms", title: "Hotel Exterior" },
+  { id: 3, image: galleryImg3, category: "Dining", title: "Restaurant" },
+  { id: 4, image: galleryImg4, category: "Lobby", title: "Hotel Lobby" },
+  { id: 5, image: galleryImg5, category: "Rooms", title: "Deluxe Room" },
+  { id: 6, image: galleryImg6, category: "Reception", title: "Reception" },
 ]
 
 
@@ -159,19 +163,21 @@ export const locationData = [
     id: 1,
     icon: <MdLocationOn />,
     title: "Address",
-    desc: ["Sahkar Nagar, Opposite Union Bank", "Tumsar Road, Tirora", "District Gondia, Maharashtra"],
+    desc: ["APMC Road, Opposite Indian Overseas Bank,",
+      "Sindhi Colony, Gondia,",
+      "Maharashtra 441601"],
   },
   {
     id: 2,
     icon: <FiPhone/>,
     title: "Phone",
-    desc: ["+91 94228 30967", "Available 24/7"],
-    href : "tel:+91 94228 30967 "
+    desc: ["+91 93736 89175", "+91 90213 47633"],
+    href : "tel:+919373689175 "
   },
   {
        id : 3, icon : < MdOutlineEmail />
 , title : "Email",
-      desc : ["info@hotelsahyog.com", "Quick response"],
-       href: "mailto:info@hotelsahyog.com"
+      desc :  ["info@hotellavishinn.com", "Quick response"],
+       href: "mailto:info@hotellavishinn.com"
     },
 ];

@@ -23,14 +23,14 @@ Email: ${formData.email}
 Room: ${formData.roomType}
 Check-in: ${formData.checkIn}
 Check-out: ${formData.checkOut}`
-    window.open(`https://wa.me/919422830967?text=${encodeURIComponent(message)}`)
+    window.open(`https://wa.me/ 93736 89175?text=${encodeURIComponent(message)}`)
   }
 
   const inputClass = "w-full border border-gray-200 rounded-xl px-4 py-3 text-gray-600 outline-none focus:border-[#1e2d45] transition-all"
   const labelClass = "text-[#1e2d45] font-medium mb-2 block"
 
   return (
-    <section id="booking" className="py-16 px-6 bg-[#f5f0e8] text-center">
+    <section id="contact" className="py-16 px-6 bg-[#f5f0e8] text-center">
       
     <h1 className="text-4xl font-medium mb-4 text-[#1e2d45]">
         Book Your Stay
@@ -48,7 +48,7 @@ Check-out: ${formData.checkOut}`
           <span className="text-white font-medium">Call Us For Instant Booking</span>
         </div>
         <a href="tel:+919422830967" className="text-white text-3xl  block mb-2">
-          +91 94228 30967
+         +91 93736 89175
         </a>
         <p className="text-gray-300 text-sm">Available 24/7 for your convenience</p>
       </div>
